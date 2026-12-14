@@ -14,7 +14,7 @@
     --label:#000000; --secondary:rgba(60,60,67,.6); --tertiary:rgba(60,60,67,.3);
     --separator:rgba(60,60,67,.29);
     --blue:#007aff; --blue-tint:rgba(0,122,255,.12);
-    --green:#34c759; --green-ink:#1e7e34; --green-tint:rgba(52,199,89,.16);
+    --green:#34c759; --green-ink:#1e7e34; --green-solid:#1e7e34; --green-tint:rgba(52,199,89,.16);
     --orange:#ff9500; --orange-ink:#9a5b00; --orange-tint:rgba(255,149,0,.16);
     --red:#ff3b30; --red-ink:#c81e14; --red-tint:rgba(255,59,48,.12);
     --material:rgba(249,249,251,.82);
@@ -77,14 +77,14 @@
   .btn.plain{background:transparent;padding-left:10px;padding-right:10px}
   .btn.danger{background:var(--red-tint);color:var(--red-ink)}
   .btn.greenbtn{background:var(--green-tint);color:var(--green-ink)}
-  .btn.small{min-height:36px;padding:6px 14px;font-size:15px;border-radius:999px}
+  .btn.small{min-height:44px;padding:8px 16px;font-size:15.5px;border-radius:999px}
   .btn.block{width:100%}
   .btn.big{min-height:54px;font-size:17px;border-radius:16px}
   .btn svg{flex:none}
 
   label.flabel,.flabel{display:block;font-size:13px;font-weight:600;color:var(--secondary);margin:0 0 6px}
   input[type=text],input[type=tel],input[type=email],input[type=number],input[type=time],textarea{
-    width:100%;min-height:46px;padding:11px 13px;border:0;border-radius:12px;
+    width:100%;min-height:48px;padding:11px 13px;border:0;border-radius:12px;
     background:var(--fill);font-size:17px;appearance:none;-webkit-appearance:none}
   textarea{min-height:118px;resize:vertical;line-height:1.45}
   input::placeholder,textarea::placeholder{color:var(--tertiary)}
@@ -105,16 +105,16 @@
   .optrow .optlabel{font-size:16px;font-weight:500}
   .optrow .optlabel small{display:block;color:var(--secondary);font-size:13.5px;font-weight:400;margin-top:1px}
   .segmented{display:flex;background:var(--fill);border-radius:10px;padding:2px;flex:0 1 248px;min-width:196px}
-  .segmented button{flex:1;min-height:34px;border:0;background:transparent;border-radius:8px;
+  .segmented button{flex:1;min-height:38px;border:0;background:transparent;border-radius:8px;
     font-weight:500;font-size:14.5px;padding:6px 8px;color:var(--label);white-space:nowrap;
     transition:background .15s ease}
   .segmented button[aria-pressed=true]{background:var(--seg-selected);box-shadow:var(--seg-shadow);font-weight:600}
   .stepper{display:flex;align-items:center;gap:2px;background:var(--fill);border-radius:10px;padding:2px}
-  .stepper button{width:40px;height:34px;border:0;background:transparent;border-radius:8px;
+  .stepper button{width:44px;height:38px;border:0;background:transparent;border-radius:8px;
     font-size:20px;font-weight:500;color:var(--blue);line-height:1}
   .stepper button:active{background:var(--seg-selected)}
   .stepper .stepval{display:flex;align-items:baseline;gap:3px;padding:0 4px}
-  .stepper input{width:40px;min-height:34px;padding:4px 0;text-align:center;background:transparent;
+  .stepper input{width:40px;min-height:38px;padding:4px 0;text-align:center;background:transparent;
     font-weight:600;font-size:16px;border-radius:6px}
   .stepper .unit{color:var(--secondary);font-size:14px}
   .timewrap{display:flex;align-items:center;gap:6px}
@@ -135,8 +135,8 @@
     background:var(--blue);color:#fff;font-weight:700;font-size:14px;flex:none}
   .stoprow .rowhead strong{font-size:15px;font-weight:600;color:var(--secondary)}
   .stoprow .rowhead .spacer{flex:1}
-  .removebtn{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
-    border:0;background:var(--red);color:#fff;font-size:19px;line-height:1;padding:0 0 2px}
+  .removebtn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;
+    border:0;background:var(--red);color:#fff;font-size:21px;line-height:1;padding:0 0 2px}
   .removebtn:active{opacity:.65}
   .stopgrid{display:grid;gap:8px;grid-template-columns:1fr 1fr}
   .stopgrid input{background:var(--card);min-width:0}
@@ -193,7 +193,7 @@
   .deliverbar .track i{display:block;height:100%;background:var(--green);width:0;transition:width .3s ease}
 
   .routelist{list-style:none;margin:0;padding:0}
-  .routeitem{display:flex;gap:12px;padding:14px 4px;border-bottom:.5px solid var(--separator);
+  .routeitem{display:flex;gap:12px;padding:16px 4px;border-bottom:.5px solid var(--separator);
     cursor:pointer;align-items:flex-start}
   .routeitem:last-child{border-bottom:0}
   .routeitem.map-selected{background:var(--blue-tint);border-radius:14px;padding-left:10px;padding-right:10px;margin:0 -6px}
@@ -209,16 +209,20 @@
   .rmeta .eta{color:var(--secondary)}
   .shopmeta{color:var(--secondary);font-size:14.5px;margin-top:5px;overflow-wrap:anywhere}
   .shopmeta b{color:var(--label);font-weight:600}
-  .itemactions{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+  .itemactions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .itemactions .btn{flex:1 1 118px}
   .chip{display:inline-flex;align-items:center;gap:4px;background:var(--green-tint);color:var(--green-ink);
     border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:600}
-  .nextbar{margin-top:16px;background:var(--blue-tint);border-radius:16px;padding:15px}
+  .nextbar{margin:2px 0 14px;background:var(--blue-tint);border-radius:18px;padding:16px}
   .nextbar.alldone{background:var(--green-tint)}
   .nextbar .nextlbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
   .nextbar.alldone .nextlbl{color:var(--green-ink)}
-  .nextbar .nextname{font-size:19px;font-weight:700;letter-spacing:-.01em;margin:3px 0 2px}
+  .nextbar .nextname{font-size:21px;font-weight:700;letter-spacing:-.01em;margin:3px 0 2px}
   .nextbar .nextsub{color:var(--secondary);font-size:15px;margin:0}
-  .nextbar .btn{margin-top:12px}
+  .nextbar .emailbtn{margin-top:8px}
+  .nextactions{display:flex;gap:8px;margin-top:13px}
+  .nextactions .btn{flex:1}
+  .btn.deliver-solid{background:var(--green-solid);color:#fff}
   .nextbar .btn[disabled]{opacity:.5;cursor:not-allowed}
   .nextbar .emailnote{color:var(--secondary);font-size:13.5px;margin:9px 2px 0;overflow-wrap:anywhere}
   .nextbar .emailnote .warn{color:var(--orange-ink);font-weight:600}
@@ -233,6 +237,50 @@
   .emptyroute{color:var(--secondary);font-size:16px;padding:4px 0 2px;margin:0}
   .footnote{color:var(--secondary);font-size:13.5px;margin:14px 0 0}
 
+
+  /* Collapsible drop details + route options (declutter) */
+  .detailtoggle,.optionstoggle{width:100%;display:flex;align-items:center;gap:8px;background:transparent;
+    border:0;padding:11px 2px 3px;text-align:left;min-height:44px}
+  .detailtoggle .dsummary{flex:1;color:var(--secondary);font-size:15px;font-weight:500}
+  .detailtoggle .dsummary.ok{color:var(--green-ink);font-weight:600}
+  .detailtoggle .dsummary.warn{color:var(--orange-ink);font-weight:600}
+  .detailtoggle .chev,.optionstoggle .chev{color:var(--blue);flex:none;transition:transform .2s ease}
+  .detailtoggle[aria-expanded=true] .chev,.optionstoggle[aria-expanded=true] .chev{transform:rotate(180deg)}
+  .stopdetails{display:none;margin-top:8px}
+  .stopdetails.open{display:block}
+  .optionstoggle{border-top:.5px solid var(--separator);margin-top:14px;padding:13px 2px 4px}
+  .optionstoggle .ot-main{flex:1;min-width:0}
+  .optionstoggle .ot-title{display:block;font-size:16px;font-weight:600}
+  .optionstoggle .ot-summary{display:block;color:var(--secondary);font-size:14px;margin-top:1px;overflow-wrap:anywhere}
+  .opts{display:none}
+  .opts.open{display:block}
+  .readyline{font-size:14.5px;color:var(--secondary);margin:16px 2px 10px;display:flex;flex-wrap:wrap;gap:2px 8px}
+  .readyline .ok{color:var(--green-ink);font-weight:600}
+  .readyline .warn{color:var(--orange-ink);font-weight:600}
+  .deliverleft{color:var(--secondary);font-size:14px;margin-top:6px}
+  .routeitem.is-next{background:var(--blue-tint);border-radius:14px;padding-left:10px;padding-right:10px;margin:0 -6px}
+  .nextpill{display:inline-block;background:var(--blue);color:#fff;font-size:11px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:3px}
+  .routeitem.done .raddr,.routeitem.done .shopmeta{opacity:.65}
+  #map.expanded{height:72vh;min-height:480px}
+  .mapcredit{align-items:center}
+  .mapcredit .btn{margin-left:auto}
+  /* iOS-style toast with optional Undo */
+  .toast{position:fixed;left:50%;transform:translateX(-50%);z-index:50;
+    bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 84px);
+    width:calc(100% - 32px);max-width:470px;display:flex;align-items:center;gap:10px;
+    background:var(--card);border:.5px solid var(--separator);border-radius:16px;padding:8px 8px 8px 16px;
+    box-shadow:0 10px 34px rgba(0,0,0,.22);font-size:15.5px;animation:toastin .25s ease}
+  .toast[hidden]{display:none}
+  .toast #toastMsg{flex:1;min-width:0}
+  .toast #toastAction{border:0;background:transparent;color:var(--blue);font-weight:700;
+    min-height:44px;padding:8px 12px;border-radius:12px}
+  @keyframes toastin{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
+  @media(min-width:901px){.toast{bottom:24px}}
+  .sheet{animation:sheetup .28s ease}
+  @keyframes sheetup{from{opacity:.5;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @media(max-width:640px){.card{padding:16px}#map{height:320px}#map.expanded{height:72vh}}
+
   /* iOS material bottom bar */
   .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:40;
     background:var(--material);
@@ -240,7 +288,7 @@
     border-top:.5px solid var(--separator);
     padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     display:flex;gap:10px}
-  .stickybar .btn{flex:1;min-height:52px;font-size:17px;border-radius:16px}
+  .stickybar .btn{flex:1;min-height:52px;font-size:16.5px;border-radius:16px;padding:10px 12px}
   @media(min-width:901px){.stickybar{display:none}}
   .savedrow{display:flex;align-items:center;gap:7px;color:var(--secondary);font-size:14px;margin:14px 2px 10px}
   .savedrow svg{flex:none;color:var(--green-ink)}
@@ -260,7 +308,8 @@
   @keyframes sp{to{transform:rotate(360deg)}}
   @media (prefers-reduced-motion: reduce){
     .spin{animation-duration:1.6s}
-    .progress i,.deliverbar .track i,.switch,.switch .knob,.btn{transition:none}
+    .progress i,.deliverbar .track i,.switch,.switch .knob,.btn,.detailtoggle .chev,.optionstoggle .chev{transition:none}
+    .sheet,.toast{animation:none}
   }
 </style>
 </head>
@@ -270,7 +319,7 @@
   <div>
     <p class="dateline" id="todayLabel"></p>
     <h1>Today&rsquo;s route</h1>
-    <p class="sub">Add every package drop &mdash; in any city, in any country &mdash; ride them in the shortest order, and email the customer and sender shop on the way and on delivery.</p>
+    <p class="sub">Add drops anywhere in the world, ride the shortest order, and email the customer + sender shop on the way and on delivery.</p>
   </div>
   <div class="today"><strong id="stopCountLabel"></strong><span>Works worldwide</span></div>
 </header>
@@ -294,7 +343,11 @@
       </div>
       <div class="startstatus" id="startStatus" role="status"></div>
 
-      <div class="opts">
+      <button type="button" class="optionstoggle" id="optionsToggle" aria-expanded="false" aria-controls="optionsPanel">
+        <span class="ot-main"><span class="ot-title">Route options</span><span class="ot-summary" id="optionsSummary"></span></span>
+        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="opts" id="optionsPanel">
         <div class="optrow">
           <span class="optlabel" id="vehLabel">Vehicle</span>
           <div class="segmented" role="group" aria-labelledby="vehLabel">
@@ -353,7 +406,7 @@
         <button class="btn primary block" id="pasteImportBtn" type="button">Add these stops</button>
       </div>
 
-      <div style="height:16px"></div>
+      <p class="readyline" id="readyLine" aria-live="polite"></p>
       <button class="btn primary big block optimize-btn" type="button">Optimize route</button>
       <div class="progress" id="progressWrap"><i id="progressBar"></i></div>
       <p class="statusline" id="statusLine" aria-live="polite"></p>
@@ -373,12 +426,14 @@
       <div class="mapcredit">
         <span>Address search &amp; road routing: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">&copy; OpenStreetMap contributors</a></span>
         <span id="mapNote">Works anywhere in the world &mdash; optimize a route to draw it here.</span>
+        <button type="button" class="btn plain small" id="mapExpandBtn" aria-expanded="false">Expand map</button>
       </div>
     </section>
 
     <section class="card" aria-labelledby="h-route" id="resultCard">
       <h2 id="h-route"><span class="stepnum">3</span> Ride in this order</h2>
       <div class="summary" id="summary">
+        <div id="nextBar"></div>
         <div class="stats">
           <div class="stat"><b id="statStops">&ndash;</b><span>Stops</span></div>
           <div class="stat"><b id="statDist">&ndash;</b><span>Total distance</span></div>
@@ -391,19 +446,24 @@
           <button class="btn" id="reoptBtn" type="button" style="display:none">Re-optimize remaining from here</button>
         </div>
         <div class="deliverbar" id="deliverBar">
-          <div class="lbl"><span>Delivered</span><span id="deliverCount"></span></div>
+          <div class="lbl"><span>Route progress</span><span id="deliverCount"></span></div>
           <div class="track"><i id="deliverFill"></i></div>
+          <div class="deliverleft" id="deliverRemaining"></div>
         </div>
-        <div id="nextBar"></div>
         <div class="stale" id="staleNote">Stops changed since this route was made &mdash; tap <strong>Optimize route</strong> again to re-sort.</div>
       </div>
       <p class="emptyroute" id="emptyRoute">No route yet. Add today&rsquo;s drops &mdash; wherever in the world they are &mdash; then tap <strong>Optimize route</strong>. Or tap <strong>Sample route</strong> to see it work.</p>
       <div id="routeListWrap"></div>
       <div class="notfound" id="notFoundBox"></div>
-      <p class="footnote" id="routeFootnote" style="display:none">Email buttons open your mail app with the message already written to the customer and sender shop &mdash; just press Send. Tapping <strong>Delivered</strong> marks the stop and opens the delivered email the same way. Times include typical city traffic and your minutes per stop.</p>
+      <p class="footnote" id="routeFootnote" style="display:none">While riding, use the <strong>Next stop</strong> card: <strong>Navigate</strong> for directions, <strong>Email on the way</strong> before you set off, then <strong>Delivered</strong> on arrival. Email buttons open your mail app with the message already written to the customer and sender shop &mdash; just press Send. Times include typical city traffic and your minutes per stop.</p>
     </section>
   </div>
 </main>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden>
+  <span id="toastMsg"></span>
+  <button type="button" id="toastAction" hidden>Undo</button>
+</div>
 
 <div class="sheetbackdrop" id="clearSheet" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="clearSheetTitle">
@@ -416,6 +476,9 @@
 
 <div class="stickybar">
   <button class="btn primary optimize-btn" type="button">Optimize route</button>
+  <a class="btn primary" id="stickyNextBtn" href="#" target="_blank" rel="noopener" style="display:none">Navigate</a>
+  <a class="btn" id="stickyEmailBtn" href="#" style="display:none">Email on the way</a>
+  <button class="btn danger" id="stickyNewDayBtn" type="button" style="display:none">Start new day</button>
   <a class="btn" id="stickyMapsBtn" href="#" target="_blank" rel="noopener" style="display:none">Open in Maps</a>
 </div>
 
@@ -444,6 +507,8 @@ var defaultUnit = unit;
 var savedAt = null;           // when the route was last auto-saved on this device
 var saveTimer = null;
 var suppressSave = false;
+var lastMissing = [];        // stops whose address was not found, for re-renders
+var stickyRawMaps = false;   // sticky bar is showing the Google-sorts-it fallback
 
 function newStop(name,address,phone,extra){
   extra=extra||{};
@@ -451,6 +516,7 @@ function newStop(name,address,phone,extra){
           custEmail:extra.custEmail||"", shop:extra.shop||"",
           shopEmail:extra.shopEmail||"", orderId:extra.orderId||"",
           lat:null, lng:null, matched:"", status:"idle", done:false,
+          detailsOpen:(extra.detailsOpen===undefined?undefined:!!extra.detailsOpen),
           onWayAt:null, deliveredAt:null, deliveredEmailAt:null};
 }
 stops.push(newStop("","",""));
@@ -502,6 +568,25 @@ function departDate(){
 }
 function areaHint(){ return ($("areaHint").value||"").trim(); }
 
+/* iOS-style toast, with an optional Undo-style action */
+var toastTimer=null, toastActionFn=null;
+function hideToast(){ $("toast").hidden=true; toastActionFn=null;
+  if(toastTimer){ clearTimeout(toastTimer); toastTimer=null; } }
+function showToast(msg,actionLabel,actionFn){
+  var t=$("toast"), btn=$("toastAction");
+  $("toastMsg").textContent=msg;
+  toastActionFn=actionFn||null;
+  btn.hidden=!actionLabel;
+  if(actionLabel) btn.textContent=actionLabel;
+  t.hidden=false;
+  t.style.animation="none"; void t.offsetWidth; t.style.animation="";
+  if(toastTimer) clearTimeout(toastTimer);
+  toastTimer=setTimeout(hideToast, actionLabel?10000:3800);
+}
+$("toastAction").addEventListener("click",function(){
+  var fn=toastActionFn; hideToast(); if(fn) fn();
+});
+
 /* ---------- auto-save (localStorage) ----------
    The whole day's route is saved on this device whenever anything changes,
    so a refresh, a trip to the mail app, or the browser closing never loses
@@ -528,7 +613,8 @@ function snapshotState(){
       return {id:s.id,name:s.name,address:s.address,phone:s.phone,
         custEmail:s.custEmail,shop:s.shop,shopEmail:s.shopEmail,orderId:s.orderId,
         lat:s.lat,lng:s.lng,matched:s.matched,status:s.status,done:!!s.done,
-        onWayAt:s.onWayAt,deliveredAt:s.deliveredAt,deliveredEmailAt:s.deliveredEmailAt};
+        onWayAt:s.onWayAt,deliveredAt:s.deliveredAt,deliveredEmailAt:s.deliveredEmailAt,
+        detailsOpen:(s.detailsOpen===undefined?null:!!s.detailsOpen)};
     }),
     route:route,
     stale:$("staleNote").classList.contains("show")
@@ -588,7 +674,8 @@ function loadSavedState(){
       shopEmail:cleanStr(s.shopEmail), orderId:cleanStr(s.orderId),
       lat:lat, lng:lng, matched:cleanStr(s.matched),
       status:(lat!=null&&lng!=null)?"found":(s.status==="notfound"?"notfound":"idle"),
-      done:!!s.done, onWayAt:cleanNum(s.onWayAt),
+      done:!!s.done, detailsOpen:(typeof s.detailsOpen==="boolean"?s.detailsOpen:undefined),
+      onWayAt:cleanNum(s.onWayAt),
       deliveredAt:cleanNum(s.deliveredAt), deliveredEmailAt:cleanNum(s.deliveredEmailAt)};
   });
   var maxId=stops.reduce(function(a,s){return Math.max(a,s.id);},0);
@@ -653,14 +740,67 @@ function applySample(){
   updateStopCount();
 })();
 function updateStopCount(){
-  var n=stops.filter(function(s){return s.address.trim();}).length;
-  $("stopCountLabel").textContent = n ? n + (n===1?" drop":" drops") + " entered" : "No drops yet";
+  var entered=stops.filter(function(x){return x.address.trim();});
+  var list=route?orderedStops():[];
+  if(list.length){
+    var done=list.filter(function(x){return x.done;}).length;
+    $("stopCountLabel").textContent=done+" of "+list.length+" delivered";
+  }else{
+    $("stopCountLabel").textContent=entered.length
+      ? entered.length+(entered.length===1?" drop":" drops")+" entered" : "No drops yet";
+  }
+  var ready=$("readyLine"); if(!ready) return;
+  if(!entered.length){
+    ready.innerHTML='<span>Add at least one drop address to optimize.</span>';
+    return;
+  }
+  var both=entered.filter(function(x){return validEmail(x.custEmail)&&validEmail(x.shopEmail);}).length;
+  var missing=entered.length-both;
+  var startLabel=startPoint?startPoint.label:($("startAddr").value.trim()||"");
+  if(startLabel.length>44) startLabel=startLabel.slice(0,43)+"\u2026";
+  ready.innerHTML=
+    '<span class="ok">&#10003; '+entered.length+(entered.length===1?" drop":" drops")+'</span><span>&middot;</span>'+
+    (missing
+      ? '<span class="warn">'+missing+(missing===1?" drop":" drops")+' missing customer/shop email</span>'
+      : '<span class="ok">&#10003; customer + shop emails on all</span>')+
+    '<span>&middot;</span>'+
+    (startLabel ? '<span>Start: '+esc(startLabel)+'</span>'
+                : '<span class="warn">No start set yet</span>');
 }
 
 /* ---------- stop input rows ---------- */
+function detailSummary(s){
+  var cust=validEmail(s.custEmail), shop=validEmail(s.shopEmail);
+  if(cust&&shop) return {text:"\u2713 Customer + shop email added"+(s.shop?" \u00b7 "+s.shop:""),cls:"ok"};
+  if(cust) return {text:"Add the sender shop email",cls:"warn"};
+  if(shop) return {text:"Add the customer email"+(s.shop?" \u00b7 from "+s.shop:""),cls:"warn"};
+  return {text:"Add customer & shop emails",cls:""};
+}
+function paintDetailSummary(s,row){
+  row=row||document.querySelector('.stoprow[data-id="'+s.id+'"]');
+  if(!row) return;
+  var el=row.querySelector("[data-dsummary]"); if(!el) return;
+  var d=detailSummary(s);
+  el.textContent=d.text; el.className="dsummary"+(d.cls?" "+d.cls:"");
+}
+function openStopDetails(s,focusField){
+  var row=document.querySelector('.stoprow[data-id="'+s.id+'"]');
+  if(!row) return;
+  s.detailsOpen=true;
+  row.querySelector(".stopdetails").classList.add("open");
+  row.querySelector(".detailtoggle").setAttribute("aria-expanded","true");
+  saveState();
+  row.scrollIntoView({behavior:"smooth",block:"center"});
+  if(focusField){
+    var inp=row.querySelector('[data-f="'+focusField+'"]');
+    if(inp) setTimeout(function(){ inp.focus({preventScroll:true}); },350);
+  }
+}
 function renderStopInputs(){
   var wrap=$("stopInputs"); wrap.innerHTML="";
   stops.forEach(function(s,i){
+    var open=s.detailsOpen!==undefined ? s.detailsOpen
+      : (validEmail(s.custEmail)!==validEmail(s.shopEmail));
     var row=document.createElement("div");
     row.className="stoprow"; row.dataset.id=s.id;
     row.innerHTML =
@@ -668,21 +808,35 @@ function renderStopInputs(){
       '<strong>Drop '+(i+1)+'</strong><span class="spacer"></span>'+
       '<button type="button" class="removebtn" data-act="remove" aria-label="Remove drop '+(i+1)+'">&minus;</button></div>'+
       '<div class="stopgrid">'+
-        '<input type="text" data-f="name" placeholder="Customer name" value="'+esc(s.name)+'" autocomplete="off" aria-label="Customer name '+(i+1)+'">'+
-        '<input type="tel" data-f="phone" placeholder="Phone (optional)" value="'+esc(s.phone)+'" autocomplete="off" aria-label="Phone '+(i+1)+'">'+
-        '<input type="text" class="wide" data-f="address" placeholder="Address — include city &amp; country" value="'+esc(s.address)+'" autocomplete="off" aria-label="Address '+(i+1)+'">'+
-        '<input type="email" class="wide" data-f="custEmail" placeholder="Customer email" value="'+esc(s.custEmail)+'" autocomplete="off" inputmode="email" aria-label="Customer email '+(i+1)+'">'+
-        '<input type="email" class="wide" data-f="shopEmail" placeholder="Shop email" value="'+esc(s.shopEmail)+'" autocomplete="off" inputmode="email" aria-label="Sender shop email '+(i+1)+'">'+
-        '<input type="text" data-f="shop" placeholder="Sender shop" value="'+esc(s.shop)+'" autocomplete="off" aria-label="Sender shop name '+(i+1)+'">'+
-        '<input type="text" data-f="orderId" placeholder="Order ID (optional)" value="'+esc(s.orderId)+'" autocomplete="off" aria-label="Order or tracking ID '+(i+1)+'">'+
+        '<input type="text" data-f="name" placeholder="Customer name" value="'+esc(s.name)+'" autocomplete="name" enterkeyhint="next" aria-label="Customer name '+(i+1)+'">'+
+        '<input type="tel" data-f="phone" placeholder="Phone" value="'+esc(s.phone)+'" autocomplete="tel" enterkeyhint="next" aria-label="Phone '+(i+1)+'">'+
+        '<input type="text" class="wide" data-f="address" placeholder="Address \u2014 include city &amp; country" value="'+esc(s.address)+'" autocomplete="street-address" enterkeyhint="next" aria-label="Address '+(i+1)+'">'+
       '</div>'+
+      '<button type="button" class="detailtoggle" aria-expanded="'+(open?"true":"false")+'" aria-label="Customer and shop email details for drop '+(i+1)+'">'+
+        '<span class="dsummary" data-dsummary></span>'+
+        '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'+
+      '</button>'+
+      '<div class="stopdetails'+(open?" open":"")+'"><div class="stopgrid">'+
+        '<input type="email" class="wide" data-f="custEmail" placeholder="Customer email" value="'+esc(s.custEmail)+'" autocomplete="email" inputmode="email" spellcheck="false" enterkeyhint="next" aria-label="Customer email '+(i+1)+'">'+
+        '<input type="email" class="wide" data-f="shopEmail" placeholder="Shop email" value="'+esc(s.shopEmail)+'" autocomplete="email" inputmode="email" spellcheck="false" enterkeyhint="next" aria-label="Sender shop email '+(i+1)+'">'+
+        '<input type="text" data-f="shop" placeholder="Sender shop" value="'+esc(s.shop)+'" autocomplete="organization" enterkeyhint="next" aria-label="Sender shop name '+(i+1)+'">'+
+        '<input type="text" data-f="orderId" placeholder="Order ID (optional)" value="'+esc(s.orderId)+'" autocomplete="off" enterkeyhint="done" aria-label="Order or tracking ID '+(i+1)+'">'+
+      '</div></div>'+
       '<div class="stopstatus" data-status></div>';
     row.querySelectorAll("input").forEach(function(inp){
       inp.addEventListener("input",function(){
         s[inp.dataset.f]=inp.value;
         if(inp.dataset.f==="address"){ s.lat=null; s.lng=null; s.matched=""; s.status="idle"; paintStopStatus(s); }
+        if(["custEmail","shopEmail","shop","orderId"].indexOf(inp.dataset.f)>=0) paintDetailSummary(s,row);
         updateStopCount(); markStale(); saveState();
       });
+    });
+    row.querySelector(".detailtoggle").addEventListener("click",function(){
+      var box=row.querySelector(".stopdetails");
+      var nowOpen=!box.classList.contains("open");
+      box.classList.toggle("open",nowOpen);
+      this.setAttribute("aria-expanded",nowOpen?"true":"false");
+      s.detailsOpen=nowOpen; saveState();
     });
     row.querySelector('[data-act="remove"]').addEventListener("click",function(){
       stops=stops.filter(function(x){return x.id!==s.id;});
@@ -691,6 +845,7 @@ function renderStopInputs(){
     });
     wrap.appendChild(row);
     paintStopStatus(s);
+    paintDetailSummary(s,row);
   });
 }
 function paintStopStatus(s){
@@ -710,14 +865,21 @@ function paintStopStatus(s){
     el.className="stopstatus"; el.innerHTML="";
   }
 }
-function markStale(){ if(route) $("staleNote").classList.add("show"); }
+function markStale(){ if(route){ $("staleNote").classList.add("show"); updateStickyBar(); } }
 
 $("addStopBtn").addEventListener("click",function(){
-  stops.push(newStop("","","")); renderStopInputs(); updateStopCount(); saveState(true);
+  var prev=null;
+  for(var i=stops.length-1;i>=0;i--){
+    if(stops[i].shop||stops[i].shopEmail){ prev=stops[i]; break; }
+  }
+  stops.push(newStop("","","",prev
+    ? {shop:prev.shop,shopEmail:prev.shopEmail,detailsOpen:false} : {}));
+  renderStopInputs(); updateStopCount(); saveState(true);
   var rows=document.querySelectorAll(".stoprow");
   var last=rows[rows.length-1];
   if(last){ last.scrollIntoView({behavior:"smooth",block:"center"});
     var inp=last.querySelector('[data-f="name"]'); if(inp) inp.focus({preventScroll:true}); }
+  if(prev) showToast("Drop added \u2014 sender shop copied from the previous drop.");
 });
 /* ---------- clear route / start new day (with confirmation) ---------- */
 function openClearSheet(){
@@ -755,15 +917,18 @@ $("clearConfirmBtn").addEventListener("click",function(){
   var ss=$("startStatus"); ss.className="startstatus"; ss.innerHTML="";
   $("staleNote").classList.remove("show");
   savedAt=null;
+  stickyRawMaps=false; $("stickyMapsBtn").href="#";
+  updateOptionsSummary();
   renderStopInputs(); updateStopCount(); renderRoute();
   paintSavedNote("Cleared \u2014 nothing is saved. New changes will auto-save on this device.");
   setStatus("Cleared. Add today\u2019s drops to start the new day.");
+  showToast("Route cleared \u2014 ready for a new day.");
   suppressSave=false;
   $("clearSheet").hidden=true;
   $("clearRouteBtn").focus();
 });
 $("sampleBtn").addEventListener("click",function(){
-  applySample();
+  applySample(); updateOptionsSummary();
   renderStopInputs(); updateStopCount(); markStale(); saveState(true);
   setStatus("Sample London route loaded &mdash; it works the same in any city. Tap <strong>Optimize route</strong> to see the sorting.");
 });
@@ -859,35 +1024,52 @@ $("pasteImportBtn").addEventListener("click",function(){
   $("pasteToggleBtn").setAttribute("aria-expanded","false");
   renderStopInputs(); updateStopCount(); markStale(); saveState(true);
   setStatus("Added <strong>"+lines.length+"</strong> drop"+(lines.length===1?"":"s")+". Tap <strong>Optimize route</strong> when ready.");
+  showToast("Added "+lines.length+" drop"+(lines.length===1?"":"s")+".");
 });
 
 /* ---------- options ---------- */
+function updateOptionsSummary(){
+  var el=$("optionsSummary"); if(!el) return;
+  var parts=[vehicle==="car"?"Car / Van":"Motorbike",
+             unit==="mi"?"Miles":"Kilometres",
+             (parseInt($("serviceMins").value,10)||0)+" min at each stop",
+             $("departTime").value?("Leave "+$("departTime").value):"Leave now"];
+  if(returnToStart) parts.push("Returns to start");
+  parts.push(companyName()||"Add company name for emails");
+  el.textContent=parts.join(" \u00b7 ");
+}
+$("optionsToggle").addEventListener("click",function(){
+  var panel=$("optionsPanel"), open=!panel.classList.contains("open");
+  panel.classList.toggle("open",open);
+  this.setAttribute("aria-expanded",open?"true":"false");
+});
 function setSegmented(a,b,value){
   $(a).setAttribute("aria-pressed",value?"true":"false");
   $(b).setAttribute("aria-pressed",value?"false":"true");
 }
-$("vehBike").addEventListener("click",function(){ vehicle="bike"; setSegmented("vehBike","vehCar",true); markStale(); saveState(true); });
-$("vehCar").addEventListener("click",function(){ vehicle="car"; setSegmented("vehBike","vehCar",false); markStale(); saveState(true); });
-$("unitKm").addEventListener("click",function(){ unit="km"; setSegmented("unitKm","unitMi",true); if(route) renderRoute(); saveState(true); });
-$("unitMi").addEventListener("click",function(){ unit="mi"; setSegmented("unitKm","unitMi",false); if(route) renderRoute(); saveState(true); });
+$("vehBike").addEventListener("click",function(){ vehicle="bike"; setSegmented("vehBike","vehCar",true); updateOptionsSummary(); markStale(); saveState(true); });
+$("vehCar").addEventListener("click",function(){ vehicle="car"; setSegmented("vehBike","vehCar",false); updateOptionsSummary(); markStale(); saveState(true); });
+$("unitKm").addEventListener("click",function(){ unit="km"; setSegmented("unitKm","unitMi",true); updateOptionsSummary(); if(route) renderRoute(); saveState(true); });
+$("unitMi").addEventListener("click",function(){ unit="mi"; setSegmented("unitKm","unitMi",false); updateOptionsSummary(); if(route) renderRoute(); saveState(true); });
 function bumpService(delta){
   var inp=$("serviceMins"), v=parseInt(inp.value,10);
   if(!isFinite(v)) v=5;
   inp.value=Math.max(0,Math.min(60,v+delta));
+  updateOptionsSummary();
   if(route) renderRoute();
   saveState(true);
 }
 $("svcMinus").addEventListener("click",function(){ bumpService(-1); });
 $("svcPlus").addEventListener("click",function(){ bumpService(1); });
-$("serviceMins").addEventListener("input",function(){ if(route) renderRoute(); saveState(); });
-$("departTime").addEventListener("input",function(){ if(route) renderRoute(); saveState(true); });
-$("departNow").addEventListener("click",function(){ $("departTime").value=""; if(route) renderRoute(); saveState(true); });
-$("companyName").addEventListener("input",function(){ saveState(); });
+$("serviceMins").addEventListener("input",function(){ updateOptionsSummary(); if(route) renderRoute(); saveState(); });
+$("departTime").addEventListener("input",function(){ updateOptionsSummary(); if(route) renderRoute(); saveState(true); });
+$("departNow").addEventListener("click",function(){ $("departTime").value=""; updateOptionsSummary(); if(route) renderRoute(); saveState(true); });
+$("companyName").addEventListener("input",function(){ updateOptionsSummary(); saveState(); });
 $("companyName").addEventListener("change",function(){ if(route) renderRoute(); saveState(true); });
 $("returnToggle").addEventListener("click",function(){
   returnToStart=!returnToStart;
   this.setAttribute("aria-checked",returnToStart?"true":"false");
-  markStale(); saveState(true);
+  updateOptionsSummary(); markStale(); saveState(true);
 });
 
 /* ---------- start point ---------- */
@@ -914,7 +1096,7 @@ function useGPS(){
                   label:"My current location",source:"gps"};
       $("startAddr").value="";
       showStartStatus("<strong>Starting from your current location.</strong> Stops will be sorted from here.");
-      markStale(); saveState(true);
+      updateStopCount(); markStale(); saveState(true);
       if(!route) renderMap([],null);
       resolve(startPoint);
     },function(err){
@@ -928,7 +1110,7 @@ function useGPS(){
 $("gpsBtn").addEventListener("click",function(){ useGPS(); });
 $("startAddr").addEventListener("input",function(){
   if(this.value.trim()&&startPoint&&startPoint.source==="gps") startPoint=null;
-  markStale(); saveState();
+  updateStopCount(); markStale(); saveState();
 });
 $("areaHint").addEventListener("input",function(){ saveState(); });
 $("areaHint").addEventListener("change",function(){
@@ -1284,6 +1466,7 @@ function orderedStops(){
 function buildMapsButtons(){
   var wrap=$("mapsButtons"); wrap.innerHTML="";
   var sticky=$("stickyMapsBtn"); sticky.style.display="none";
+  stickyRawMaps=false;
   if(!route) return;
   var list=orderedStops();
   var origin={lat:route.startLat,lng:route.startLng};
@@ -1319,6 +1502,8 @@ function showRawMapsButton(active){
   a.textContent="Let Google Maps sort these addresses";
   wrap.appendChild(a);
   var sticky=$("stickyMapsBtn"); sticky.href=url; sticky.style.display="";
+  stickyRawMaps=true;
+  document.querySelector(".stickybar .optimize-btn").style.display="";
 }
 
 
@@ -1409,32 +1594,51 @@ function renderNextBar(list){
   if(idx<0){
     var emailed=list.filter(function(x){return x.deliveredEmailAt&&recipientsOf(x).length;}).length;
     var note=emailed===list.length
-      ? "Delivered emails were opened for every package — check your mail app that each one was sent."
+      ? "Delivered emails were opened for every package \u2014 check your mail app that each one was sent."
       : "Delivered emails were opened for "+emailed+" of "+list.length+
         " packages. Use the Delivered email button on any stop below to send the rest.";
     bar.innerHTML='<div class="nextbar alldone"><div class="nextlbl">Route complete</div>'+
       '<div class="nextname">All '+list.length+' package'+(list.length===1?"":"s")+' delivered</div>'+
-      '<p class="nextsub">'+esc(note)+'</p></div>';
+      '<p class="nextsub">'+esc(note)+'</p>'+
+      '<button type="button" class="btn primary big block emailbtn" data-newday="1">Clear route / Start new day</button></div>';
     return;
   }
-  var s=list[idx], leg=route.legs[idx]||{dist:null};
+  var s=list[idx], leg=route.legs[idx]||{dist:null,dur:0};
   var to=recipientsOf(s), miss=missingEmailsOf(s);
-  var html='<div class="nextbar"><div class="nextlbl">Next stop · '+(idx+1)+' of '+list.length+'</div>'+
+  var clock=departDate().getTime(), factor=trafficFactor(), svc=serviceSecs();
+  for(var k=0;k<=idx;k++){
+    clock+=((route.legs[k]||{dur:0}).dur)*factor*1000;
+    if(k<idx) clock+=svc*1000;
+  }
+  var navUrl="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination="+s.lat+","+s.lng;
+  var html='<div class="nextbar"><div class="nextlbl">Next stop \u00b7 '+(idx+1)+' of '+list.length+
+    ' \u00b7 arrive ~'+fmtClock(new Date(clock))+'</div>'+
     '<div class="nextname">'+esc(s.name||("Stop "+(idx+1)))+'</div>'+
-    '<p class="nextsub">'+esc(s.address)+' · '+fmtDist(leg.dist)+' · about '+legMins(idx)+' min ride'+
-    (s.shop?' · from '+esc(s.shop):"")+'</p>';
+    '<p class="nextsub">'+esc(s.address)+' \u00b7 '+fmtDist(leg.dist)+' \u00b7 about '+legMins(idx)+' min ride'+
+    (s.shop?' \u00b7 from '+esc(s.shop):"")+(s.orderId?' \u00b7 order '+esc(s.orderId):"")+'</p>'+
+    '<div class="nextactions">'+
+      '<a class="btn primary big" href="'+navUrl+'" target="_blank" rel="noopener">'+
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 19-8-8 19-2.5-8.5L3 11z"/></svg>'+
+      'Navigate</a>'+
+      '<button type="button" class="btn big deliver-solid" data-done="'+s.id+'" data-idx="'+idx+'">'+
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'+
+      'Delivered</button>'+
+    '</div>';
   if(to.length){
-    html+='<a class="btn primary big block" data-email="onway" data-stop="'+s.id+'" data-idx="'+idx+
+    html+='<a class="btn big block emailbtn" data-email="onway" data-stop="'+s.id+'" data-idx="'+idx+
       '" href="'+esc(mailtoUrl(s,"onway",idx))+'">'+
       '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>'+
       esc(emailButtonLabel(s,"onway"))+'</a>'+
       '<p class="emailnote">Opens your mail app, already written to '+esc(to.join(" and "))+
-      ' — just press Send.'+
-      (miss.length?' <span class="warn">Missing: '+esc(miss.join(" and "))+' (add it in step 2).</span>':"")+'</p>';
+      ' \u2014 just press Send.'+
+      (miss.length?' <span class="warn">Missing: '+esc(miss.join(" and "))+'.</span>':"")+'</p>'+
+      (miss.length
+        ? '<button type="button" class="btn plain small" data-add-emails="'+s.id+'">Add the missing '+esc(miss.join(" and "))+'</button>'
+        : "");
   }else{
-    html+='<button class="btn primary big block" type="button" disabled>Email customer + shop — on the way</button>'+
+    html+='<button type="button" class="btn big block emailbtn" data-add-emails="'+s.id+'">Add customer &amp; shop emails</button>'+
       '<p class="emailnote"><span class="warn">No email addresses for this drop yet.</span> '+
-      'Add the customer and shop emails in step 2 to enable one-tap notifications.</p>';
+      'Add them to enable one-tap on-the-way and delivered notifications.</p>';
   }
   html+='</div>';
   bar.innerHTML=html;
@@ -1442,7 +1646,7 @@ function renderNextBar(list){
 
 /* ---------- render result ---------- */
 function renderRoute(missing){
-  missing=missing||[];
+  missing=missing||[]; lastMissing=missing;
   var list=orderedStops();
   var has=!!route&&list.length>0;
   $("summary").classList.toggle("show",has);
@@ -1478,6 +1682,7 @@ function renderRoute(missing){
     '<div class="rname">'+esc(route.startLabel)+'</div>'+
     '<div class="raddr">Leave '+fmtClock(depart)+'</div></div></div><ol class="routelist">';
   var clock=depart.getTime();
+  var nextIdx=firstUndoneIdx(); if(nextIdx>=list.length) nextIdx=-1;
   list.forEach(function(s,i){
     var leg=route.legs[i]||{dist:null,dur:0};
     clock+=leg.dur*factor*1000;
@@ -1504,9 +1709,10 @@ function renderRoute(missing){
       emailBtn='<a class="btn small" data-email="delivered" data-stop="'+s.id+'" data-idx="'+i+
         '" href="'+esc(mailtoUrl(s,"delivered",i))+'">Delivered email</a>';
     }
-    html+='<li class="routeitem'+(s.done?" done":"")+'" data-stop="'+s.id+'" data-idx="'+i+'" tabindex="0">'+
+    html+='<li class="routeitem'+(s.done?" done":"")+(i===nextIdx?" is-next":"")+'" data-stop="'+s.id+'" data-idx="'+i+'" tabindex="0">'+
       '<span class="num">'+(s.done?"&#10003;":(i+1))+'</span>'+
-      '<div class="body"><div class="rname">'+esc(s.name||("Stop "+(i+1)))+'</div>'+
+      '<div class="body"><div class="rname">'+esc(s.name||("Stop "+(i+1)))+
+      (i===nextIdx?'<span class="nextpill">Next</span>':"")+'</div>'+
       '<div class="raddr">'+esc(s.address)+'</div>'+shopLine+
       '<div class="rmeta"><span class="leg">'+fmtDist(leg.dist)+' &middot; '+fmtDur(leg.dur*factor)+' ride</span>'+
       '<span class="eta">Arrive ~'+fmtClock(arrive)+'</span>'+chips+'</div>'+
@@ -1514,7 +1720,7 @@ function renderRoute(missing){
         '<a class="btn small" href="'+navUrl+'" target="_blank" rel="noopener">Navigate</a>'+
         (s.phone?'<a class="btn small" href="tel:'+esc(s.phone.replace(/[^\d+]/g,""))+'">Call</a>':"")+
         emailBtn+
-        '<button type="button" class="btn small'+(s.done?"":" greenbtn")+'" data-done="'+s.id+'" data-idx="'+i+'">'+(s.done?"Undo":"Delivered")+'</button>'+
+        '<button type="button" class="btn small'+(s.done?"":" deliver-solid")+'" data-done="'+s.id+'" data-idx="'+i+'">'+(s.done?"Undo":"Delivered")+'</button>'+
       '</div></div></li>';
   });
   if(route.roundtrip&&route.legs.length>list.length){
@@ -1532,7 +1738,7 @@ function renderRoute(missing){
       selectRouteRow(parseInt(row.dataset.idx,10),true);
     });
   });
-  wrap.querySelectorAll("[data-done]").forEach(function(btn){
+  document.querySelectorAll("[data-done]").forEach(function(btn){
     btn.addEventListener("click",function(){
       var s=stops.filter(function(x){return x.id==btn.dataset.done;})[0];
       if(!s) return;
@@ -1542,6 +1748,14 @@ function renderRoute(missing){
         var url=mailtoUrl(s,"delivered",parseInt(btn.dataset.idx,10));
         if(url) s.deliveredEmailAt=Date.now();
         renderRoute(missing); saveState(true);
+        showToast("\u2713 Delivered to "+(s.name||"this stop")+
+          (url?" \u2014 delivered email opened, just press Send.":"."),
+          "Undo",function(){
+            s.done=false; s.deliveredAt=null;
+            renderRoute(lastMissing); saveState(true);
+            showToast("Marked not delivered"+
+              (s.deliveredEmailAt?" \u2014 the delivered email may already have been sent.":"."));
+          });
         // One tap does both: mark delivered and open the prefilled
         // delivered email to customer + shop, ready to send.
         if(url) setTimeout(function(){
@@ -1551,8 +1765,19 @@ function renderRoute(missing){
       }else{
         s.deliveredAt=null;
         renderRoute(missing); saveState(true);
+        showToast("Marked not delivered"+
+          (s.deliveredEmailAt?" \u2014 the delivered email may already have been sent.":"."));
       }
     });
+  });
+  document.querySelectorAll("[data-add-emails]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var s=stops.filter(function(x){return x.id==btn.dataset.addEmails;})[0];
+      if(s) openStopDetails(s, validEmail(s.custEmail)?"shopEmail":"custEmail");
+    });
+  });
+  document.querySelectorAll("[data-newday]").forEach(function(btn){
+    btn.addEventListener("click",openClearSheet);
   });
   document.querySelectorAll("[data-email]").forEach(function(link){
     link.addEventListener("click",function(){
@@ -1574,12 +1799,73 @@ function updateDeliverBar(){
   var list=orderedStops();
   var done=list.filter(function(s){return s.done;}).length;
   var bar=$("deliverBar");
-  bar.classList.toggle("show",list.length>0&&done>0);
-  $("deliverCount").textContent=done+" / "+list.length;
+  bar.classList.toggle("show",list.length>0);
+  $("deliverCount").textContent=list.length?done+" / "+list.length+" delivered":"";
   $("deliverFill").style.width=list.length?Math.round(100*done/list.length)+"%":"0";
   var remaining=list.length-done;
+  if(!list.length){
+    $("deliverRemaining").textContent="";
+  }else if(!remaining){
+    $("deliverRemaining").textContent="All packages delivered \u2713";
+  }else{
+    var idx=firstUndoneIdx(), dist=0, secs=0;
+    for(var i=idx;i<route.legs.length;i++){
+      dist+=(route.legs[i].dist||0);
+      secs+=(route.legs[i].dur||0)*trafficFactor();
+    }
+    secs+=serviceSecs()*remaining;
+    $("deliverRemaining").textContent=remaining+(remaining===1?" stop":" stops")+
+      " left \u00b7 "+fmtDist(dist)+" \u00b7 about "+fmtDur(secs)+" to finish";
+  }
   $("reoptBtn").style.display=(done>0&&remaining>0)?"":"none";
+  updateStickyBar();
+  updateStopCount();
 }
+/* The phone bottom bar follows the phase of work: Optimize before a route
+   exists, Navigate + Email while riding, Start new day when finished.
+   Editing stops brings Optimize back (stale route). */
+function updateStickyBar(){
+  var opt=document.querySelector(".stickybar .optimize-btn");
+  var next=$("stickyNextBtn"), email=$("stickyEmailBtn"),
+      newDay=$("stickyNewDayBtn"), maps=$("stickyMapsBtn");
+  if(!opt||!next) return;
+  var list=route?orderedStops():[];
+  var idx=list.length?firstUndoneIdx():-1;
+  var stale=$("staleNote").classList.contains("show");
+  opt.style.display=""; next.style.display="none"; email.style.display="none";
+  newDay.style.display="none"; maps.style.display="none";
+  if(list.length&&idx<list.length){
+    var s=list[idx];
+    next.href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination="+s.lat+","+s.lng;
+    next.textContent="Navigate \u00b7 Stop "+(idx+1);
+    next.style.display="";
+    if(!stale){
+      opt.style.display="none";
+      if(recipientsOf(s).length){
+        email.href=mailtoUrl(s,"onway",idx);
+        email.dataset.stop=s.id; email.dataset.idx=idx;
+        email.style.display="";
+      }else{
+        maps.style.display="";
+      }
+    }
+  }else if(list.length&&idx>=list.length){
+    newDay.style.display="";
+    if(!stale) opt.style.display="none";
+  }else if(stickyRawMaps){
+    maps.style.display="";
+  }
+}
+$("stickyEmailBtn").addEventListener("click",function(){
+  var s=stops.filter(function(x){return x.id==this.dataset.stop;})[0];
+  if(!s) return;
+  var url=mailtoUrl(s,"onway",parseInt(this.dataset.idx,10));
+  if(url) this.href=url;
+  s.onWayAt=Date.now();
+  saveState(true);
+  setTimeout(function(){ renderRoute(lastMissing); },700);
+});
+$("stickyNewDayBtn").addEventListener("click",openClearSheet);
 function selectRouteRow(idx,fromList){
   document.querySelectorAll(".routeitem").forEach(function(r){
     r.classList.toggle("map-selected",parseInt(r.dataset.idx,10)===idx);
@@ -1666,6 +1952,14 @@ function showMapFallback(){
   $("map").style.display="none";
   $("mapFallback").classList.add("show");
 }
+$("mapExpandBtn").addEventListener("click",function(){
+  var el=$("map"), expanded=!el.classList.contains("expanded");
+  el.classList.toggle("expanded",expanded);
+  this.setAttribute("aria-expanded",expanded?"true":"false");
+  this.textContent=expanded?"Shrink map":"Expand map";
+  renderMap(orderedStops(),route?route.geometry:null);
+  if(expanded) el.scrollIntoView({behavior:"smooth",block:"start"});
+});
 if(window.matchMedia){
   var mq=window.matchMedia("(prefers-color-scheme: dark)");
   if(mq.addEventListener) mq.addEventListener("change",function(){
@@ -1691,7 +1985,7 @@ $("copyBtn").addEventListener("click",function(){
   });
   lines.push("Total: "+fmtDist(route.totalDist)+" · finish ~"+fmtClock(new Date(clock)));
   var text=lines.join("\n"), btn=this;
-  function done(){ btn.textContent="Copied — paste it anywhere"; setTimeout(function(){btn.textContent="Copy route list";},2600); }
+  function done(){ btn.textContent="Copied — paste it anywhere"; showToast("Route list copied \u2014 paste it anywhere."); setTimeout(function(){btn.textContent="Copy route list";},2600); }
   if(navigator.clipboard&&navigator.clipboard.writeText){
     navigator.clipboard.writeText(text).then(done,function(){ fallbackCopy(text); done(); });
   }else{ fallbackCopy(text); done(); }
@@ -1711,6 +2005,11 @@ if(loadResult===false) applySample();
 setSegmented("vehBike","vehCar",vehicle==="bike");
 setSegmented("unitKm","unitMi",unit==="km");
 $("returnToggle").setAttribute("aria-checked",returnToStart?"true":"false");
+if(window.innerWidth>=901){
+  $("optionsPanel").classList.add("open");
+  $("optionsToggle").setAttribute("aria-expanded","true");
+}
+updateOptionsSummary();
 if(startPoint){
   showStartStatus(startPoint.source==="gps"
     ? "<strong>Starting from your saved location.</strong> Tap <strong>Use my current location</strong> to update it to where you are now."
@@ -1735,6 +2034,8 @@ if(loadResult&&loadResult.restored){
 }else{
   paintSavedNote("Auto-saves on this device as you work \u2014 reopening restores your route.");
 }
+updateStickyBar();
+updateStopCount();
 })();
 </script>
 </body>
